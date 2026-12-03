@@ -1,0 +1,111 @@
+<!-- Author: Joona Vuopala -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martta the Dog | Register</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Meet My Basset Hound Martta</h1>
+            <p class="tagline">Life is simply better with four paws around.</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="register.html" aria-current="page">Register</a></li>
+                    <li><a href="registered.html">Registered</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="form-section">
+            <h2>Join the Martta Fan Club</h2>
+            <p class="form-intro">
+                Create an account to join our community of hound lovers, receive photo updates,
+                and share outdoor adventure stories. All fields are required.
+            </p>
+
+            <form class="register-form" id="entry-form">
+
+                <!-- Hidden source identifier -->
+                <input type="hidden" name="source" value="a7-registration">
+
+                <!-- 1. Name -->
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required
+                        placeholder="e.g. Joona Vuopala">
+                </div>
+
+                <!-- 2. Email Address -->
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required
+                        placeholder="name@example.com">
+                </div>
+
+                <!-- 3. Username (minlength 3) -->
+                <div class="form-group">
+                    <label for="username">Username (min. 3 characters)</label>
+                    <input type="text" id="username" name="username" minlength="3" autocomplete="username" required
+                        placeholder="Choose a username">
+                </div>
+
+                <!-- 4. Password (minlength 8, no name attribute so script excludes it) -->
+                <div class="form-group">
+                    <label for="password">Password (min. 8 characters)</label>
+                    <input type="password" id="password" minlength="8" autocomplete="new-password" required
+                        placeholder="Create a secure password">
+                </div>
+
+                <!-- 5. User Type (select with 3 topic options) -->
+                <div class="form-group">
+                    <label for="user-type">Fan Member Type</label>
+                    <select id="user-type" name="user_type" required>
+                        <option value="">Select your member role</option>
+                        <option value="hound-owner">Basset Hound Owner</option>
+                        <option value="dog-enthusiast">General Dog Enthusiast</option>
+                        <option value="fan-club-supporter">Martta Fan Supporter</option>
+                    </select>
+                </div>
+
+                <!-- 6. Accept Terms of Use (checkbox, unchecked by default) -->
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label" for="terms">
+                        <input type="checkbox" id="terms" name="terms" value="accepted" required>
+                        <span>I accept the <a href="#terms-modal" class="terms-link">Terms of Use</a> and agree to share
+                            kindness with all hounds.</span>
+                    </label>
+                </div>
+
+                <!-- Single Submit Button -->
+                <button type="submit" class="button">Save details</button>
+
+                <p id="form-status" role="status"></p>
+                <p class="page-switch-link"><a href="registered.html">View registered members &rarr;</a></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Joona Vuopala. Created for Basics of Web Development course.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
