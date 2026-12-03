@@ -1,0 +1,74 @@
+<!-- Author: Joona Vuopala -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martta the Dog | Registered Members</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Meet My Basset Hound Martta</h1>
+            <p class="tagline">Life is simply better with four paws around.</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="registered.html" aria-current="page">Registered</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="table-section">
+            <h2>Registered Fan Club Members</h2>
+            <p class="table-intro">
+                Members saved in your browser's local storage appear below.
+                <a href="register.html" class="terms-link">&larr; Back to registration form</a>
+            </p>
+
+            <div class="table-actions">
+                <button type="button" id="clear-table" class="button button-secondary">Clear saved data</button>
+            </div>
+
+            <p id="table-status" role="status"></p>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col" data-field="name">Name</th>
+                            <th scope="col" data-field="email">Email Address</th>
+                            <th scope="col" data-field="username">Username</th>
+                            <th scope="col" data-field="password">Password</th>
+                            <th scope="col" data-field="user_type">User Type</th>
+                            <th scope="col" data-field="terms">Terms of Use</th>
+                            <th scope="col" data-field="source">Source</th>
+                            <th scope="col" data-field="submittedAt">Submitted at (UTC)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-rows"></tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Joona Vuopala. Created for Basics of Web Development course.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
